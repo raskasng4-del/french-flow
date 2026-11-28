@@ -5141,6 +5141,12 @@
       "file": "day208_conjugaison.mp4",
       "published": true,
       "date": "2026-11-27"
+    },
+    {
+      "type": "Grammaire",
+      "file": "day209_grammaire.mp4",
+      "published": true,
+      "date": "2026-11-28"
     }
   ],
   "last_publish_date": "2026-11-28",
@@ -7133,6 +7139,12 @@
         "last_reviewed": "2026-11-26",
         "interval": 1,
         "next_review": "2026-11-27"
+      },
+      "85": {
+        "first_seen": "2026-11-28",
+        "last_reviewed": "2026-11-28",
+        "interval": 1,
+        "next_review": "2026-11-29"
       }
     },
     "verbs": {
@@ -7504,7 +7516,7 @@
       }
     }
   },
-  "curriculum_idx": 1041,
+  "curriculum_idx": 1042,
   "generated_count": 0,
   "used_combos": []
 }
