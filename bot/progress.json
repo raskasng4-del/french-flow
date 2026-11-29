@@ -5153,6 +5153,12 @@
       "file": "day209_quiz.mp4",
       "published": true,
       "date": "2026-11-29"
+    },
+    {
+      "type": "Conjugaison",
+      "file": "day209_conjugaison.mp4",
+      "published": true,
+      "date": "2026-11-29"
     }
   ],
   "last_publish_date": "2026-11-29",
@@ -7498,9 +7504,9 @@
       },
       "57": {
         "first_seen": "2026-11-05",
-        "last_reviewed": "2026-11-05",
-        "interval": 1,
-        "next_review": "2026-11-06"
+        "last_reviewed": "2026-11-29",
+        "interval": 2,
+        "next_review": "2026-12-01"
       },
       "58": {
         "first_seen": "2026-11-07",
@@ -7528,7 +7534,7 @@
       }
     }
   },
-  "curriculum_idx": 1044,
+  "curriculum_idx": 1045,
   "generated_count": 0,
   "used_combos": []
 }
