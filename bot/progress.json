@@ -5147,9 +5147,15 @@
       "file": "day209_grammaire.mp4",
       "published": true,
       "date": "2026-11-28"
+    },
+    {
+      "type": "Quiz",
+      "file": "day209_quiz.mp4",
+      "published": true,
+      "date": "2026-11-29"
     }
   ],
-  "last_publish_date": "2026-11-28",
+  "last_publish_date": "2026-11-29",
   "spaced_repetition": {
     "words": {
       "1": {
@@ -6633,6 +6639,12 @@
         "last_reviewed": "2026-11-27",
         "interval": 1,
         "next_review": "2026-11-28"
+      },
+      "280": {
+        "first_seen": "2026-11-29",
+        "last_reviewed": "2026-11-29",
+        "interval": 1,
+        "next_review": "2026-11-30"
       }
     },
     "grammar": {
@@ -7516,7 +7528,7 @@
       }
     }
   },
-  "curriculum_idx": 1043,
+  "curriculum_idx": 1044,
   "generated_count": 0,
   "used_combos": []
 }
