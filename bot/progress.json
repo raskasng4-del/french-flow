@@ -5159,9 +5159,15 @@
       "file": "day209_conjugaison.mp4",
       "published": true,
       "date": "2026-11-29"
+    },
+    {
+      "type": "Grammaire",
+      "file": "day210_grammaire.mp4",
+      "published": true,
+      "date": "2026-11-30"
     }
   ],
-  "last_publish_date": "2026-11-29",
+  "last_publish_date": "2026-11-30",
   "spaced_repetition": {
     "words": {
       "1": {
@@ -7163,6 +7169,12 @@
         "last_reviewed": "2026-11-28",
         "interval": 1,
         "next_review": "2026-11-29"
+      },
+      "86": {
+        "first_seen": "2026-11-30",
+        "last_reviewed": "2026-11-30",
+        "interval": 1,
+        "next_review": "2026-12-01"
       }
     },
     "verbs": {
@@ -7534,7 +7546,7 @@
       }
     }
   },
-  "curriculum_idx": 1046,
+  "curriculum_idx": 1047,
   "generated_count": 0,
   "used_combos": []
 }
