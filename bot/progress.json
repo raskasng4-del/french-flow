@@ -5165,6 +5165,12 @@
       "file": "day210_grammaire.mp4",
       "published": true,
       "date": "2026-11-30"
+    },
+    {
+      "type": "Quiz",
+      "file": "day210_quiz.mp4",
+      "published": true,
+      "date": "2026-11-30"
     }
   ],
   "last_publish_date": "2026-11-30",
@@ -6657,6 +6663,12 @@
         "last_reviewed": "2026-11-29",
         "interval": 1,
         "next_review": "2026-11-30"
+      },
+      "282": {
+        "first_seen": "2026-11-30",
+        "last_reviewed": "2026-11-30",
+        "interval": 1,
+        "next_review": "2026-12-01"
       }
     },
     "grammar": {
@@ -7546,7 +7558,7 @@
       }
     }
   },
-  "curriculum_idx": 1048,
+  "curriculum_idx": 1049,
   "generated_count": 0,
   "used_combos": []
 }
