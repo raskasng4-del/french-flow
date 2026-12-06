@@ -5201,6 +5201,12 @@
       "file": "day212_quiz.mp4",
       "published": true,
       "date": "2026-12-06"
+    },
+    {
+      "type": "Conjugaison",
+      "file": "day212_conjugaison.mp4",
+      "published": true,
+      "date": "2026-12-06"
     }
   ],
   "last_publish_date": "2026-12-06",
@@ -7603,10 +7609,16 @@
         "last_reviewed": "2026-10-17",
         "interval": 8,
         "next_review": "2026-10-25"
+      },
+      "62": {
+        "first_seen": "2026-12-06",
+        "last_reviewed": "2026-12-06",
+        "interval": 1,
+        "next_review": "2026-12-07"
       }
     }
   },
-  "curriculum_idx": 1059,
+  "curriculum_idx": 1060,
   "generated_count": 0,
   "used_combos": []
 }
