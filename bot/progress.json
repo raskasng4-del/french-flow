@@ -5195,9 +5195,15 @@
       "file": "day211_conjugaison.mp4",
       "published": true,
       "date": "2026-12-05"
+    },
+    {
+      "type": "Quiz",
+      "file": "day212_quiz.mp4",
+      "published": true,
+      "date": "2026-12-06"
     }
   ],
-  "last_publish_date": "2026-12-05",
+  "last_publish_date": "2026-12-06",
   "spaced_repetition": {
     "words": {
       "1": {
@@ -6699,6 +6705,12 @@
         "last_reviewed": "2026-12-04",
         "interval": 1,
         "next_review": "2026-12-05"
+      },
+      "286": {
+        "first_seen": "2026-12-06",
+        "last_reviewed": "2026-12-06",
+        "interval": 1,
+        "next_review": "2026-12-07"
       }
     },
     "grammar": {
@@ -7594,7 +7606,7 @@
       }
     }
   },
-  "curriculum_idx": 1058,
+  "curriculum_idx": 1059,
   "generated_count": 0,
   "used_combos": []
 }
